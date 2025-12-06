@@ -82,9 +82,9 @@ async function customAlarmHandler(e) {
 		settings.notifications.customSongName = fileName;
 		alarmSongSelectorContainer.classList.add("disabled");
 		//
-		toast("Custom alarm uploaded", "bg-blue-500", "play");
+		toast("Custom alarm uploaded", "bg-black", "play");
 	} catch (error) {
-		toast("Can't upload song", "bg-rose-500");
+		toast("Can't upload song", "bg-gray-600");
 	} finally {
 		Loader(customSongContainer, false);
 	}
@@ -103,11 +103,11 @@ async function deleteSongHandler() {
 			uploadSongText.textContent = "Select";
 			settings.notifications.customSongName = "";
 			alarmSongSelectorContainer.classList.remove("disabled");
-			toast("Song deleted", "bg-blue-500", "play");
+			toast("Song deleted", "bg-black", "play");
 			return;
 		}
 
-		toast("Song not found", "bg-rose-500", "play");
+		toast("Song not found", "bg-gray-600", "play");
 	};
 
 	request.onerror = () => {

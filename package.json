@@ -1,13 +1,25 @@
 {
-	"name": "pomodoro",
-	"private": true,
-	"version": "0.0.0",
+	"name": "pomodoro-timer",
+	"version": "1.0.0",
+	"description": "A modern, customizable Pomodoro Timer web application with black and white theme",
 	"type": "module",
 	"scripts": {
 		"dev": "vite --open",
 		"build": "vite build",
 		"preview": "vite preview"
 	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/YOUR-USERNAME/pomodoro-timer.git"
+	},
+	"keywords": [
+		"pomodoro",
+		"timer",
+		"productivity",
+		"vite",
+		"tailwindcss"
+	],
+	"license": "MIT",
 	"devDependencies": {
 		"vite": "^7.0.4"
 	},

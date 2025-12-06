@@ -26,7 +26,7 @@ function loadSettings() {
 		const saved = localStorage.getItem("settings");
 		return saved ? JSON.parse(saved) : structuredClone(defaultSettings);
 	} catch {
-		toast("default settings loaded", "bg-blue-500", "play");
+		toast("default settings loaded", "bg-black", "play");
 		return structuredClone(defaultSettings);
 	}
 }

@@ -16,7 +16,7 @@ alarmCheckBox.addEventListener("change", alarmChecker);
 function alarmChecker() {
 	if (alarmCheckBox.checked) {
 		settings.notifications.alarmEnabled = true;
-		toast("Alarms activated", "bg-blue-500", "play");
+		toast("Alarms activated", "bg-black", "play");
 	} else {
 		settings.notifications.alarmEnabled = false;
 	}
@@ -47,7 +47,7 @@ async function alarm() {
 	const song = await getAlarmSong();
 
 	if (!song.url) {
-		toast("No alarm sound selected!", "bg-rose-500", "play");
+		toast("No alarm sound selected!", "bg-gray-600", "play");
 		hideWithAnimation(alarmModal, "move-right", "move-left");
 		return;
 	}

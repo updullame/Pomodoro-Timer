@@ -12,7 +12,7 @@ async function notificationHandler() {
 		const permission = await Notification.requestPermission();
 
 		if (permission === "granted") {
-			toast("Notifications activated", "bg-blue-500", "play");
+			toast("Notifications activated", "bg-black", "play");
 			settings.notifications.enabled = true;
 		}
 	} else {
@@ -22,7 +22,7 @@ async function notificationHandler() {
 
 function sendNotif() {
 	if (!settings.notifications.enabled) {
-		toast("Enable notifications in settings", "bg-rose-500", "play");
+		toast("Enable notifications in settings", "bg-gray-600", "play");
 		return;
 	}
 

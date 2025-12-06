@@ -66,7 +66,7 @@ function resetSettings() {
 	settingsMap.uploadSongText.textContent = "Selected";
 	settingsMap.customSongInput.value = "";
 	//
-	toast("Settings reset", "bg-blue-500");
+	toast("Settings reset", "bg-black");
 }
 
 loadSettingsToUi(settings);

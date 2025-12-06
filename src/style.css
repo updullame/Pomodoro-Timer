@@ -17,8 +17,8 @@
 /* Theme variables            */
 /* ////////////////////////// */
 @theme {
-	--color-primary: #da4d35;
-	--color-accent: #f2835c;
+	--color-primary: #000000;
+	--color-accent: #333333;
 	--color-black: #060504;
 	--color-gray: #474747;
 	--color-white: #f9f9f9;
@@ -73,11 +73,11 @@
 	}
 
 	.dropdown-btn {
-		@apply text-xl flex justify-center items-center text-center py-4 w-36 duration-200 ease-custom hover:text-accent;
+		@apply text-xl flex justify-center items-center text-center py-4 w-36 duration-200 ease-custom hover:text-gray-600;
 	}
 
 	.btn-rounded-full {
-		@apply rounded-full border border-solid border-black/10 p-3 bg-slate-50 duration-200 ease-custom dark:bg-transparent dark:border-white/10 hover:bg-primary hover:text-white;
+		@apply rounded-full border border-solid border-black/10 p-3 bg-slate-50 duration-200 ease-custom dark:bg-transparent dark:border-white/10 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black;
 	}
 
 	.btn-rounded {
@@ -95,7 +95,7 @@
 
 #toggle-dropdown {
 	&.active {
-		@apply bg-primary text-white;
+		@apply bg-black text-white dark:bg-white dark:text-black;
 	}
 }
 
@@ -148,7 +148,7 @@
 }
 
 .checkbox:checked ~ .custom-checkbox > .custom-checkbox-inner {
-	@apply translate-x-full bg-blue-500;
+	@apply translate-x-full bg-black dark:bg-white;
 }
 
 .pomodoro-modal--nav button.active {
